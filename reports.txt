@@ -1,0 +1,63 @@
+
+----------------------------------------
+--- Project Report ---
+Project Name: Makkah_project
+Initial Budget: 90000.0
+Spent Amount: 35000.0
+Remaining Budget: 55000.0
+Status: Healthy and stable.
+----------------------------------------
+
+----------------------------------------
+--- Project Report ---
+Project Name: Jeddah_project
+Initial Budget: 200000.0
+Spent Amount: 190000.0
+Remaining Budget: 10000.0
+Status: Healthy and stable.
+----------------------------------------
+
+----------------------------------------
+--- Project Report ---
+Project Name: Taif_project
+Initial Budget: 500000.0
+Spent Amount: 499000.0
+Remaining Budget: 1000.0
+Status: Warning! Budget is getting low.
+----------------------------------------
+
+----------------------------------------
+--- Project Report ---
+Project Name: Al-Baha_project
+Initial Budget: 70000.0
+Spent Amount: 69000.0
+Remaining Budget: 1000.0
+Status: Warning! Budget is getting low.
+----------------------------------------
+
+----------------------------------------
+--- Project Report ---
+Project Name: Taif_project
+Initial Budget: 10000.0
+Spent Amount: 4000.0
+Remaining Budget: 6000.0
+Status: Healthy and stable.
+----------------------------------------
+
+----------------------------------------
+--- Project Report ---
+Project Name: Taif_project
+Initial Budget: 10000.0
+Spent Amount: 4000.0
+Remaining Budget: 6000.0
+Status: Healthy and stable.
+----------------------------------------
+
+----------------------------------------
+--- Project Report ---
+Project Name: reprts
+Initial Budget: 100.0
+Spent Amount: 50.0
+Remaining Budget: 50.0
+Status: Warning! Budget is getting low.
+----------------------------------------

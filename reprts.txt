@@ -1,0 +1,7 @@
+
+--- Project Report ---
+Project Name: exit
+Initial Budget: 200000.0
+Spent Amount: 40000.0
+Remaining Budget: 160000.0
+Status: healthy and stable.

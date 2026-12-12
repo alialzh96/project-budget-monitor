@@ -1,0 +1,380 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg1: #0f172a;
+  --bg2: #111827;
+  --card: rgba(255, 255, 255, 0.06);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --input: #1e293b;
+  --text: #ffffff;
+  --muted: #94a3b8;
+  --green: #22c55e;
+  --green-hover: #16a34a;
+  --red: #ef4444;
+  --red-hover: #dc2626;
+  --blue: #3b82f6;
+  --blue-hover: #2563eb;
+  --orange: #f59e0b;
+  --orange-hover: #d97706;
+}
+
+body {
+  direction: rtl;
+  font-family: Tahoma, Arial, sans-serif;
+  background: linear-gradient(135deg, var(--bg1), var(--bg2));
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* صفحة الدخول */
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.login-box {
+  width: 430px;
+  max-width: 100%;
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  backdrop-filter: blur(16px);
+  border-radius: 22px;
+  padding: 40px;
+  box-shadow: 0 20px 50px rgba(0,0,0,.35);
+}
+
+.login-box h1 {
+  font-size: 34px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.login-box p {
+  color: var(--muted);
+  margin-bottom: 28px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.login-box input,
+.login-box button {
+  width: 100%;
+}
+
+/* عام */
+
+button,
+input,
+select {
+  border: none;
+  outline: none;
+  font-size: 15px;
+  border-radius: 12px;
+}
+
+input,
+select {
+  background: var(--input);
+  color: white;
+  padding: 14px 15px;
+  margin-bottom: 14px;
+  transition: .25s;
+}
+
+input:focus,
+select:focus {
+  box-shadow: 0 0 0 2px rgba(59,130,246,.35);
+}
+
+button {
+  cursor: pointer;
+  padding: 13px 18px;
+  background: var(--green);
+  color: white;
+  font-weight: bold;
+  transition: .25s;
+}
+
+button:hover {
+  background: var(--green-hover);
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: scale(.98);
+}
+
+/* اللوحة */
+
+.dashboard {
+  width: 96%;
+  max-width: 1500px;
+  margin: auto;
+  padding: 28px 0 50px;
+}
+
+/* الشريط العلوي */
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 26px;
+  padding: 18px 22px;
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: 18px;
+}
+
+.topbar h1 {
+  font-size: 32px;
+}
+
+.logout {
+  background: var(--red);
+  min-width: 120px;
+}
+
+.logout:hover {
+  background: var(--red-hover);
+}
+
+/* العناوين */
+
+h2 {
+  font-size: 28px;
+  margin-bottom: 18px;
+}
+
+h3 {
+  font-size: 18px;
+  margin-top: 18px;
+  color: var(--green);
+}
+
+p {
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+/* بطاقات */
+
+.section {
+  margin-top: 24px;
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.15);
+}
+
+.section h2 {
+  margin-bottom: 18px;
+}
+
+/* صف الإدخال */
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 160px;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+/* أزرار الموظف */
+
+.btn-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
+  gap: 14px;
+  margin: 22px 0;
+}
+
+.btn-grid button:nth-child(1) {
+  background: var(--green);
+}
+
+.btn-grid button:nth-child(2) {
+  background: var(--blue);
+}
+
+.btn-grid button:nth-child(2):hover {
+  background: var(--blue-hover);
+}
+
+.btn-grid button:nth-child(4) {
+  background: var(--orange);
+}
+
+.btn-grid button:nth-child(4):hover {
+  background: var(--orange-hover);
+}
+
+/* العداد */
+
+.timer-box {
+  margin-top: 18px;
+  padding: 18px;
+  border-radius: 16px;
+  background: rgba(34,197,94,.12);
+  border: 1px solid rgba(34,197,94,.25);
+  text-align: center;
+}
+
+.timer-box h2 {
+  margin: 0;
+  font-size: 30px;
+  letter-spacing: 1px;
+}
+
+/* الرسائل */
+
+.message-success {
+  color: var(--green);
+}
+
+.message-error {
+  color: var(--red);
+}
+
+.message-info {
+  color: #38bdf8;
+}
+
+/* الجداول */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+thead {
+  background: linear-gradient(90deg, #16a34a, #22c55e);
+}
+
+thead th {
+  padding: 15px;
+  font-size: 15px;
+}
+
+tbody tr {
+  background: rgba(255,255,255,.03);
+  border-bottom: 1px solid rgba(255,255,255,.06);
+  transition: .2s;
+}
+
+tbody tr:hover {
+  background: rgba(255,255,255,.06);
+}
+
+tbody td {
+  padding: 14px;
+  text-align: center;
+  font-size: 14px;
+}
+
+td button {
+  padding: 8px 12px;
+  font-size: 13px;
+  margin: 0 3px;
+}
+
+td button:first-child {
+  background: var(--blue);
+}
+
+td button:first-child:hover {
+  background: var(--blue-hover);
+}
+
+td button:last-child {
+  background: var(--red);
+}
+
+td button:last-child:hover {
+  background: var(--red-hover);
+}
+
+/* بحث */
+
+.search-box {
+  margin-bottom: 10px;
+}
+
+/* بطاقات إحصائية */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  padding: 20px;
+  border-radius: 18px;
+}
+
+.stat-card span {
+  display: block;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.stat-card strong {
+  font-size: 28px;
+}
+
+/* الجوال */
+
+@media (max-width: 900px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .topbar h1 {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  .dashboard {
+    width: 94%;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .login-box {
+    padding: 28px 20px;
+  }
+
+  .login-box h1 {
+    font-size: 28px;
+  }
+}
